@@ -1,0 +1,17 @@
+# Binaries
+app
+*.exe
+*.out
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local outputs
+brief.md
+runs.csv
+charts/
+
+# Python
+__pycache__/
+*.pyc
